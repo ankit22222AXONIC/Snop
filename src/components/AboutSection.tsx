@@ -2,6 +2,7 @@ import React from 'react';
 import { motion } from 'framer-motion';
 import { Compass, Lightbulb, Wrench, Sparkles } from 'lucide-react';
 import { CreepyButton } from './ui/creepy-button';
+import { TapReveal } from './ui/tap-reveal';
 
 export const AboutSection: React.FC = () => {
   return (
@@ -40,8 +41,11 @@ export const AboutSection: React.FC = () => {
 
           {/* Three Cards */}
           <div className="grid grid-cols-1 sm:grid-cols-3 gap-4 mt-8 pt-8 border-t border-white/10">
-            <div className="flex items-start gap-3.5 p-4 rounded-2xl bg-white/[0.02] border border-white/5 hover:border-white/15 transition-colors">
-              <div className="p-2.5 rounded-xl bg-white/5 text-neutral-200">
+            <TapReveal
+              className="rounded-2xl border-white/10 bg-[#121214] text-white [--tap-reveal-1:#141417] [--tap-reveal-2:#19191d] [--tap-reveal-3:#202025] [--tap-reveal-twinkle:#3f3f46] [--tap-reveal-flash:#e4e4e7]"
+              contentClassName="flex items-start gap-3.5 p-4"
+            >
+              <div className="p-2.5 rounded-xl bg-white/5 text-neutral-200 shrink-0">
                 <Compass className="w-5 h-5" />
               </div>
               <div>
@@ -50,10 +54,13 @@ export const AboutSection: React.FC = () => {
                   Interested in understanding how programming, AI, and technology work.
                 </p>
               </div>
-            </div>
+            </TapReveal>
 
-            <div className="flex items-start gap-3.5 p-4 rounded-2xl bg-white/[0.02] border border-white/5 hover:border-white/15 transition-colors">
-              <div className="p-2.5 rounded-xl bg-white/5 text-neutral-200">
+            <TapReveal
+              className="rounded-2xl border-white/10 bg-[#121214] text-white [--tap-reveal-1:#141417] [--tap-reveal-2:#19191d] [--tap-reveal-3:#202025] [--tap-reveal-twinkle:#3f3f46] [--tap-reveal-flash:#e4e4e7]"
+              contentClassName="flex items-start gap-3.5 p-4"
+            >
+              <div className="p-2.5 rounded-xl bg-white/5 text-neutral-200 shrink-0">
                 <Lightbulb className="w-5 h-5" />
               </div>
               <div>
@@ -62,10 +69,13 @@ export const AboutSection: React.FC = () => {
                   Exploring new concepts, experimenting with tools, and learning from mistakes.
                 </p>
               </div>
-            </div>
+            </TapReveal>
 
-            <div className="flex items-start gap-3.5 p-4 rounded-2xl bg-white/[0.02] border border-white/5 hover:border-white/15 transition-colors">
-              <div className="p-2.5 rounded-xl bg-white/5 text-neutral-200">
+            <TapReveal
+              className="rounded-2xl border-white/10 bg-[#121214] text-white [--tap-reveal-1:#141417] [--tap-reveal-2:#19191d] [--tap-reveal-3:#202025] [--tap-reveal-twinkle:#3f3f46] [--tap-reveal-flash:#e4e4e7]"
+              contentClassName="flex items-start gap-3.5 p-4"
+            >
+              <div className="p-2.5 rounded-xl bg-white/5 text-neutral-200 shrink-0">
                 <Wrench className="w-5 h-5" />
               </div>
               <div>
@@ -74,7 +84,7 @@ export const AboutSection: React.FC = () => {
                   Turning ideas into small projects and exploring different possibilities.
                 </p>
               </div>
-            </div>
+            </TapReveal>
           </div>
 
           {/* Bottom Line */}
