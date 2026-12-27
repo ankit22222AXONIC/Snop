@@ -1,6 +1,7 @@
 import React from 'react';
 import { motion } from 'framer-motion';
 import { Compass, Lightbulb, Wrench, Sparkles } from 'lucide-react';
+import { CreepyButton } from './ui/creepy-button';
 
 export const AboutSection: React.FC = () => {
   return (
@@ -77,9 +78,17 @@ export const AboutSection: React.FC = () => {
           </div>
 
           {/* Bottom Line */}
-          <div className="mt-8 pt-6 border-t border-white/10 flex items-center gap-2 text-xs font-mono text-neutral-400">
-            <Sparkles className="w-3.5 h-3.5 text-amber-300" />
-            <span>Student &bull; Technology Enthusiast &bull; Independent Learner</span>
+          <div className="mt-8 pt-6 border-t border-white/10 flex flex-wrap items-center justify-between gap-4">
+            <div className="flex items-center gap-2 text-xs font-mono text-neutral-400">
+              <Sparkles className="w-3.5 h-3.5 text-amber-300" />
+              <span>Student &bull; Technology Enthusiast &bull; Independent Learner</span>
+            </div>
+
+            <CreepyButton
+              onClick={() => document.querySelector('#projects')?.scrollIntoView({ behavior: 'smooth' })}
+            >
+              View Projects
+            </CreepyButton>
           </div>
         </div>
       </motion.div>
