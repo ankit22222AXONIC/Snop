@@ -91,7 +91,7 @@ export function FaqAccordion({
                 )}
               >
                 <div className="overflow-hidden">
-                  <div className="px-5 sm:px-6 pb-6 pt-1 text-sm sm:text-base font-light text-neutral-300 leading-relaxed pl-14 sm:pl-16 border-t border-white/5">
+                  <div className="px-5 sm:px-6 pb-6 pt-1 text-sm sm:text-base font-light text-neutral-300 leading-relaxed pl-5 sm:pl-16 border-t border-white/5">
                     <p className="opacity-95">{item.answer}</p>
                   </div>
                 </div>

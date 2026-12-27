@@ -32,6 +32,7 @@ export const FooterSection: React.FC = () => {
             src="./motionsites-background-d38a1a89.mp4"
           />
           <div className="absolute inset-0 bg-gradient-to-b from-black/45 via-black/25 to-black/70 pointer-events-none" />
+          <div className="absolute inset-0 bg-black/45 sm:hidden pointer-events-none" />
         </div>
 
         {/* Top spacer */}

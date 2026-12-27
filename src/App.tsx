@@ -16,7 +16,6 @@ import { FooterSection } from './components/FooterSection';
 export const App: React.FC = () => {
   return (
     <div className="relative w-full min-h-screen bg-[#0C0C0C] text-[#D7E2EA] overflow-x-hidden font-kanit">
-      {/* Mobile Screen Blocker (Active only on screens < 768px) */}
       <MobileBlocker />
 
       {/* 4-second animated flower loading screen */}

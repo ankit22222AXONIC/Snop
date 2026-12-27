@@ -41,6 +41,7 @@ export default defineConfig({
               ? withoutScript.slice(0, bodyCloseIdx) + `<script>\n${scriptBody}\n</script>\n` + withoutScript.slice(bodyCloseIdx)
               : withoutScript + `<script>\n${scriptBody}\n</script>`;
             fs.writeFileSync(rootFile, finalHtml, 'utf8');
+            fs.writeFileSync(path.resolve(__dirname, 'dist/index.html'), finalHtml, 'utf8');
             console.log('[copy-to-root] Standalone index.html successfully configured for direct local opening!');
           }
         }

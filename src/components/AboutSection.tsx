@@ -1,6 +1,6 @@
 import React from 'react';
 import { motion } from 'framer-motion';
-import { Compass, Lightbulb, Wrench, ArrowRight, Sparkles } from 'lucide-react';
+import { Compass, Lightbulb, Wrench, Sparkles } from 'lucide-react';
 
 export const AboutSection: React.FC = () => {
   return (
@@ -27,23 +27,26 @@ export const AboutSection: React.FC = () => {
         <div className="rounded-3xl border border-white/10 bg-neutral-900/60 backdrop-blur-xl p-6 sm:p-8 md:p-10 shadow-[0_12px_40px_rgba(0,0,0,0.5)]">
           <div className="space-y-6 text-neutral-300 font-light text-base sm:text-lg leading-relaxed">
             <p className="text-lg sm:text-xl text-white font-normal leading-relaxed">
-              I&apos;m a student and aspiring agentic programmer who enjoys exploring AI, programming, experimenting with new technologies, and turning ideas into real projects.
+              I&apos;m a student with a strong interest in programming, artificial intelligence, and technology. I enjoy exploring new tools, experimenting with ideas, and understanding how different technologies work. What started as curiosity about computers gradually turned into an interest in programming and building things of my own.
             </p>
             <p>
-              I&apos;m still learning, building, making mistakes, and improving with every experiment. Rather than waiting until I have every concept mastered, I jump right into the code—testing hypotheses, debugging errors, and discovering how complex systems interact under the hood.
+              I&apos;m still learning and figuring things out as I go. I explore different programming languages, experiment with AI tools, work on personal projects, and try to understand the technology behind them. Sometimes things work, sometimes they don&apos;t, and quite often I find myself going back to fix something I didn&apos;t understand the first time.
+            </p>
+            <p>
+              I don&apos;t have everything figured out, and I&apos;m not trying to pretend that I do. I&apos;m here to learn, experiment, make mistakes, and gradually get better at turning ideas into something real. For me, technology is an opportunity to explore, create, and understand what&apos;s possible.
             </p>
           </div>
 
-          {/* Core Mindset Cards */}
+          {/* Three Cards */}
           <div className="grid grid-cols-1 sm:grid-cols-3 gap-4 mt-8 pt-8 border-t border-white/10">
             <div className="flex items-start gap-3.5 p-4 rounded-2xl bg-white/[0.02] border border-white/5 hover:border-white/15 transition-colors">
               <div className="p-2.5 rounded-xl bg-white/5 text-neutral-200">
                 <Compass className="w-5 h-5" />
               </div>
               <div>
-                <h3 className="text-sm font-semibold text-white">Curiosity Driven</h3>
+                <h3 className="text-sm font-semibold text-white">Curious by Technology</h3>
                 <p className="text-xs text-neutral-400 font-light mt-1 leading-relaxed">
-                  Always asking how things work under the hood instead of treating code as a black box.
+                  Interested in understanding how programming, AI, and technology work.
                 </p>
               </div>
             </div>
@@ -53,9 +56,9 @@ export const AboutSection: React.FC = () => {
                 <Lightbulb className="w-5 h-5" />
               </div>
               <div>
-                <h3 className="text-sm font-semibold text-white">Trial &amp; Error</h3>
+                <h3 className="text-sm font-semibold text-white">Learning Through Experience</h3>
                 <p className="text-xs text-neutral-400 font-light mt-1 leading-relaxed">
-                  Embracing mistakes and debugging sessions as the fastest way to truly learn engineering.
+                  Exploring new concepts, experimenting with tools, and learning from mistakes.
                 </p>
               </div>
             </div>
@@ -65,28 +68,18 @@ export const AboutSection: React.FC = () => {
                 <Wrench className="w-5 h-5" />
               </div>
               <div>
-                <h3 className="text-sm font-semibold text-white">Active Builder</h3>
+                <h3 className="text-sm font-semibold text-white">Building Personal Projects</h3>
                 <p className="text-xs text-neutral-400 font-light mt-1 leading-relaxed">
-                  Building functional projects, from desktop agents to game logic and local AI scripts.
+                  Turning ideas into small projects and exploring different possibilities.
                 </p>
               </div>
             </div>
           </div>
 
-          {/* Button to Visit About Page / Details */}
-          <div className="mt-8 pt-6 border-t border-white/10 flex flex-wrap items-center justify-between gap-4">
-            <div className="flex items-center gap-2 text-xs font-mono text-neutral-400">
-              <Sparkles className="w-3.5 h-3.5 text-amber-300" />
-              <span>Independent &bull; Student &bull; Builder</span>
-            </div>
-
-            <a
-              href="#about"
-              className="inline-flex items-center gap-2 px-5 py-2.5 rounded-full border border-white/20 bg-white/[0.05] hover:bg-white text-white hover:text-black font-medium text-sm transition-all duration-200 shadow-sm"
-            >
-              <span>Explore My Background</span>
-              <ArrowRight className="w-4 h-4" />
-            </a>
+          {/* Bottom Line */}
+          <div className="mt-8 pt-6 border-t border-white/10 flex items-center gap-2 text-xs font-mono text-neutral-400">
+            <Sparkles className="w-3.5 h-3.5 text-amber-300" />
+            <span>Student &bull; Technology Enthusiast &bull; Independent Learner</span>
           </div>
         </div>
       </motion.div>
